@@ -70,7 +70,7 @@ jobs:
           install -Dm644 data/branding/antarctical-app-icon.png "dist/$name/share/icons/hicolor/512x512/apps/korora.tech.Antarctical.png"
           tar -C dist -czf "dist/$name.tar.gz" "$name"
           (cd dist && sha256sum "$name.tar.gz" > "$name.tar.gz.sha256")
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: release
           path: |
